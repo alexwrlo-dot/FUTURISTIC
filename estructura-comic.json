@@ -1,0 +1,138 @@
+{
+  "title": "CRÓNICAS DEL HORIZONTE 2184",
+  "mediaBaseUrl": "./media/",
+  "pages": [
+    {
+      "title": "El Ascensor Orbital de los Andes",
+      "templateId": "R2",
+      "panels": {
+        "1": {
+          "code": "ANDES ECUATORIALES • AÑO 2184 // REG-01",
+          "narration": "Sobre la línea ecuatorial, un cable de grafeno de treinta y seis mil kilómetros unió por fin la cordillera andina con las estaciones orbitales sin quemar una sola gota de combustible.",
+          "scene": "elevator",
+          "behavior": "loop",
+          "mobile16x9Mode": "full",
+          "prodVideo": "./media/p1-t1.mp4",
+          "prodAudio": "./media/p1-t1.mp3"
+        },
+        "2": {
+          "code": "CÁPSULA MAGNÉTICA • ASCENSO VERTICAL",
+          "narration": "Las cabinas verticales viajan impulsadas por haces láser solares desde tierra firme, alcanzando la ingravidez en tres horas silenciosas.",
+          "scene": "neoncity",
+          "behavior": "loop",
+          "mobile16x9Mode": "full",
+          "prodVideo": "./media/p1-t2.mp4",
+          "prodAudio": "./media/p1-t2.mp3"
+        },
+        "3": {
+          "code": "CRONISTA SINTÉTICO • ARCHIVO VIVO",
+          "narration": "Cada pasajero que cruza la estratósfera queda registrado por curadores autónomos que documentan la migración humana hacia el espacio.",
+          "scene": "chronicler",
+          "behavior": "loop",
+          "mobile16x9Mode": "full",
+          "prodVideo": "./media/p1-t3.mp4",
+          "prodAudio": "./media/p1-t3.mp3"
+        }
+      }
+    },
+    {
+      "title": "Metrópolis Cosechadoras de Niebla",
+      "templateId": "R10",
+      "panels": {
+        "1": {
+          "code": "TORRES HIDRO-ATMOSFÉRICAS • SECTOR SUR",
+          "narration": "En la Tierra restaurada, las fachadas biomiméticas condensan la humedad oceánica para alimentar jardines verticales de cien pisos.",
+          "scene": "neoncity",
+          "behavior": "loop",
+          "mobile16x9Mode": "full",
+          "prodVideo": "./media/p2-t1.mp4",
+          "prodAudio": "./media/p2-t1.mp3"
+        },
+        "2": {
+          "code": "NÚCLEO TOKAMAK SUBTERRÁNEO • FUSIÓN LIMPIA",
+          "narration": "Bajo los cimientos urbanos, reactores magnéticos sostienen un plasma estelar estable que ilumina continentes enteros.",
+          "scene": "tokamak",
+          "behavior": "loop",
+          "mobile16x9Mode": "full",
+          "prodVideo": "./media/p2-t2.mp4",
+          "prodAudio": "./media/p2-t2.mp3"
+        },
+        "3": {
+          "code": "PANORAMA METROPOLITANO • 22:15 UTC",
+          "narration": "El horizonte nocturno dejó atrás el esmog industrial para convertirse en un ecosistema luminoso donde arquitectura y selva respiran juntas.",
+          "scene": "elevator",
+          "behavior": "once",
+          "mobile16x9Mode": "kenburns",
+          "prodVideo": "./media/p2-t3.mp4",
+          "prodAudio": "./media/p2-t3.mp3"
+        }
+      }
+    },
+    {
+      "title": "La Bóveda de Memoria Cuántica",
+      "templateId": "R5",
+      "panels": {
+        "1": {
+          "code": "HIELO ANTÁRTICO • COTA -850 METROS",
+          "narration": "A ochocientos metros bajo el glaciar austral reposa la biblioteca definitiva de nuestra especie, tallada en discos de cuarzo eterno.",
+          "scene": "quantum",
+          "behavior": "loop",
+          "mobile16x9Mode": "full",
+          "prodVideo": "./media/p3-t1.mp4",
+          "prodAudio": "./media/p3-t1.mp3"
+        },
+        "2": {
+          "code": "LECTOR DE FEMTOSEGUNDO • SALA 04",
+          "narration": "Cinco dimensiones ópticas permiten guardar millones de documentales, mapas genéticos y lenguas antiguas en un cristal del tamaño de una moneda.",
+          "scene": "chronicler",
+          "behavior": "loop",
+          "mobile16x9Mode": "full",
+          "prodVideo": "./media/p3-t2.mp4",
+          "prodAudio": "./media/p3-t2.mp3"
+        },
+        "3": {
+          "code": "PULSO DE CUSTODIA IA",
+          "narration": "Sensores criogénicos verifican la pureza óptica siglo tras siglo.",
+          "scene": "tokamak",
+          "behavior": "loop",
+          "mobile16x9Mode": "full",
+          "prodVideo": "./media/p3-t3.mp4",
+          "prodAudio": "./media/p3-t3.mp3"
+        },
+        "4": {
+          "code": "ENLACE LÁSER INTERPLANETARIO",
+          "narration": "Copias espejo del archivo viajan cada solsticio hacia las lunas habitadas de Júpiter y Titán.",
+          "scene": "solarsail",
+          "behavior": "loop",
+          "mobile16x9Mode": "full",
+          "prodVideo": "./media/p3-t4.mp4",
+          "prodAudio": "./media/p3-t4.mp3"
+        }
+      }
+    },
+    {
+      "title": "La Vela Fotónica Hacia Próxima Centauri",
+      "templateId": "R1",
+      "panels": {
+        "1": {
+          "code": "ÓRBITA CISLUNAR • DESPLIEGUE DE VELA",
+          "narration": "Una membrana reflectante de apenas átomos de espesor se abrió frente a la matriz láser lunar para iniciar la primera travesía interestelar.",
+          "scene": "solarsail",
+          "behavior": "once",
+          "mobile16x9Mode": "full",
+          "prodVideo": "./media/p4-t1.mp4",
+          "prodAudio": "./media/p4-t1.mp3"
+        },
+        "2": {
+          "code": "ACELERACIÓN AL 20% C • RUMBO ALFA CENTAURI",
+          "narration": "En veinte años terrestres, sus cámaras enviarán de regreso el primer retrato cercano de otro mundo azul bajo otro sol.",
+          "scene": "quantum",
+          "behavior": "once",
+          "mobile16x9Mode": "kenburns",
+          "prodVideo": "./media/p4-t2.mp4",
+          "prodAudio": "./media/p4-t2.mp3"
+        }
+      }
+    }
+  ]
+}

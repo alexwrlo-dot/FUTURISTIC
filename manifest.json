@@ -1,0 +1,18 @@
+{
+  "name": "Crónicas del Horizonte 2184 — Cómic Documental",
+  "short_name": "Horizonte 2184",
+  "description": "Cómic documental futurista interactivo con miniclips Google Flow y voz narrativa.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#060a16",
+  "theme_color": "#060a16",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
